@@ -1,0 +1,4 @@
+data_dir: data/fake_news
+experiment_name: Lab5_NLP_Fake_News_Text_Length
+max_features: 12000
+max_len: 160

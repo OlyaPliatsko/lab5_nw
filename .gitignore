@@ -1,0 +1,7 @@
+venv/
+mlops_lab5/venv/
+__pycache__/
+.DS_Store
+*.zip
+mlruns/
+artifacts/

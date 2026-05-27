@@ -1,0 +1,4 @@
+data_dir: data/dogs
+img_size: 128
+num_workers: 2
+experiment_name: Lab5_CV_Dogs_GAP_vs_Flatten
